@@ -56,6 +56,8 @@ s.pop() | [4, 'dog', True] | 8.4 |
 s.pop() | [4, 'dog'] | True |
 s.size() | [4, 'dog'] | 2 |
 
+## Infix, Prefix, and Postfix Expressions
+
 ## Source
 [Objectives](https://runestone.academy/ns/books/published/pythonds3/BasicDS/Objectives.html)
 
@@ -64,4 +66,6 @@ s.size() | [4, 'dog'] | 2 |
 [Stacks](https://runestone.academy/ns/books/published/pythonds3/BasicDS/WhatisaStack.html)
 
 [Stack ADT](https://runestone.academy/ns/books/published/pythonds3/BasicDS/TheStackAbstractDataType.html)
+
+[Infix, Prefix, Postfix](https://runestone.academy/ns/books/published/pythonds3/BasicDS/InfixPrefixandPostfixExpressions.html)
 
