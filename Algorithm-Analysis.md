@@ -117,3 +117,10 @@ Sum is 5000000050000000 required 0.00000119 seconds
 > The figure below shows graphs of the common functions from the table above. Notice that when *n* is small, the functions are not very well defined with respect to one another. It is hard to tell which is dominant. However, as *n* grows, there is a definite relationship and it is easy to see how they compare with one another.
 
 ![PlotComonBifOFunctions](https://github.com/blktheta/data-structures-and-algorithms/assets/123565866/70bbaa22-f2c7-4afe-bade-4ed0746ba5d2)
+
+## Source
+[Objectives](https://runestone.academy/ns/books/published/pythonds3/AlgorithmAnalysis/Objectives.html)
+
+[Algoithm Analysis](https://runestone.academy/ns/books/published/pythonds3/AlgorithmAnalysis/WhatIsAlgorithmAnalysis.html)
+
+[Big O Notation](https://runestone.academy/ns/books/published/pythonds3/AlgorithmAnalysis/BigONotation.html)
