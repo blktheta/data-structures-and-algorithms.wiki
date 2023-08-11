@@ -4,14 +4,6 @@
 - To understand the abstract data types stack, queue, deque, and list.
 - To be able to implement the ADTs stack, queue, and deque using Python lists.
 - To understand the performance of the implementations of basic linear data structures.
-- To understand prefix, infix, and postfix expression formats.
-- To use stacks to evaluate postfix expressions.
-- To use stacks to convert expressions from infix to postfix.
-- To use queues for basic timing simulations.
-- To be able to recognize problem properties where stacks, queues, and deques are appropriate data structures.
-- To be able to implement the abstract data type list as a linked list using the node and reference pattern.
-- To be able to compare the performance of our linked list implementation with Python’s list implementation.
-
 
 ## Linear Strucures
 Stacks, queues, deques, and lists are examples of data collections whose items are ordered depending on how they are added or removed. Once an item is added, it stays in that position relative to the other elements that came before and came after it. Collections such as these are often referred to as **linear data structures**.
@@ -56,7 +48,38 @@ s.pop() | [4, 'dog', True] | 8.4 |
 s.pop() | [4, 'dog'] | True |
 s.size() | [4, 'dog'] | 2 |
 
-## Infix, Prefix, and Postfix Expressions
+## Queues
+A **queue** is an ordered collection of items where the addition of new items happens at one end, called the *rear*, and the removal of existing items occurs at the other end, commonly called the *front*. As an element enters the queue it starts at the rear and makes its way toward the front, waiting until that time when it is the next element to be removed.
+
+The most recently added item in the queue must wait at the end of the collection. The item that has been in the collection the longest is at the front. This ordering principle is sometimes called **FIFO, first in, first out**. It is also known as *first come, first served*.
+
+Computer science also has common examples of queues. The image below shows a simple queue of Python data objects.
+<p align="center">
+<img src="https://github.com/blktheta/data-structures-and-algorithms/assets/123565866/4d1e08bc-17dc-41a6-888d-b1dfd87ff679">
+</p>
+
+### The Queue Abstract Data Type
+The queue abstract data type is defined by the following structure and operations. A queue is structured, as described above, as an ordered collection of items which are added at one end, called the *rear*, and removed from the other end, called the *front*. Queues maintain a FIFO ordering property. The queue operations are given below.
+- `Queue()` creates a new queue that is empty. It needs no parameters and returns an empty queue.
+- `enqueue(item)` adds a new item to the rear of the queue. It needs the item and returns nothing.
+- `dequeue()` removes the front item from the queue. It needs no parameters and returns the item. The queue is modified.
+- `is_empty()` tests to see whether the queue is empty. It needs no parameters and returns a boolean value.
+- `size()` returns the number of items in the queue. It needs no parameters and returns an integer.
+
+As an example, if we assume that `q` is a queue that has been created and is currently empty, then the table below shows the results of a sequence of queue operations. The queue contents are shown such that the front is on the right. The first item enqueued was `4` so it is the first item returned by `dequeue`.
+
+Queue Operation | Queue Contents | Return Value |
+-- | :--: | :--: |
+q.is_empty() | [] | True |
+q.enqueue(4) | [4] |  
+q.enqueue("dog") | ['dog',4] |  
+q.enqueue(True) | [True, 'dog', 4] |  
+q.size() | [True, 'dog', 4] | 3 |
+q.is_empty() | [True, 'dog', 4] | False |
+q.enqueue(8.4) | [8.4,True, 'dog', 4] |  
+q.dequeue() | [8.4, True, 'dog'] | 4 |
+q.dequeue() | [8.4, True] | 'dog' |
+q.size() | [8.4, True] | 2 |
 
 ## Source
 [Objectives](https://runestone.academy/ns/books/published/pythonds3/BasicDS/Objectives.html)
@@ -67,5 +90,6 @@ s.size() | [4, 'dog'] | 2 |
 
 [Stack ADT](https://runestone.academy/ns/books/published/pythonds3/BasicDS/TheStackAbstractDataType.html)
 
-[Infix, Prefix, Postfix](https://runestone.academy/ns/books/published/pythonds3/BasicDS/InfixPrefixandPostfixExpressions.html)
+[Queues](https://runestone.academy/ns/books/published/pythonds3/BasicDS/WhatIsaQueue.html)
 
+[Queues ADT](https://runestone.academy/ns/books/published/pythonds3/BasicDS/TheQueueAbstractDataType.html)
